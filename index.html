@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Nombre | Portafolio Digital · TIE & Negocios Digitales</title>
+  <meta name="description"
+    content="Portafolio profesional especializado en animación 3D, videojuegos, edición de video, creación de contenido, redes sociales, diseño gráfico y desarrollo web full stack.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome (iconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">AXL<span>.</span></div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- ===== FONDO DE PARTÍCULAS ===== -->
+  <canvas id="particles"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">AXL<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active-link">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <a href="#contacto" class="btn btn-nav">Hablemos</a>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / PRESENTACIÓN ===== -->
+  <header id="inicio" class="hero">
+    <div class="blob blob-cyan hero-blob-1" data-parallax="0.18"></div>
+    <div class="blob blob-blue hero-blob-2" data-parallax="0.3"></div>
+
+    <div class="hero-container" id="heroParallax">
+
+      <div class="hero-text">
+        <p class="hero-hello hero-reveal">Hola, mi nombre es</p>
+        <h1 class="hero-name hero-reveal">Axel Yahir Espinoza Juarez</h1>
+        <h2 class="hero-role hero-reveal">
+          Soy <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+        </h2>
+        <p class="hero-desc hero-reveal">
+          Especialista en el área <strong>TIE</strong> (Tecnologías de la Información y Entornos digitales),
+          enfocado en <strong>entornos virtuales</strong> y <strong>negocios digitales</strong>.
+          Transformo ideas en experiencias visuales e interactivas: desde mundos 3D y videojuegos,
+          hasta marcas digitales completas.
+        </p>
+
+        <div class="hero-buttons hero-reveal">
+          <a href="#portafolio" class="btn btn-primary">Ver portafolio <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contacto" class="btn btn-outline">Contactar</a>
+        </div>
+
+        <div class="hero-socials hero-reveal">
+          <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          <a href="https://wa.me/5583702364" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+              class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- ============================================================
+         TU FOTO: assets/img/profile.png — para cambiarla, reemplaza
+         ese archivo (mismo nombre) por otra foto tuya.
+         ============================================================ -->
+      <div class="hero-photo hero-reveal" id="heroPhotoParallax">
+        <div class="photo-frame" id="photoFrame">
+          <div class="photo-glow"></div>
+          <img src="assets/img/profile.png" alt="Foto de perfil" id="profileImg"
+            onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
+          <div class="photo-fallback" id="photoFallback">
+            <i class="fa-solid fa-user"></i>
+            <span>Tu foto aquí</span>
+          </div>
+          <div class="photo-ring"></div>
+          <div class="badge-floating badge-1"><i class="fa-solid fa-cube"></i> 3D</div>
+          <div class="badge-floating badge-2"><i class="fa-solid fa-code"></i> Web</div>
+          <div class="badge-floating badge-3"><i class="fa-solid fa-gamepad"></i> Games</div>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#sobre-mi" class="scroll-indicator" aria-label="Bajar">
+      <span></span>
+      <p>Scroll</p>
+    </a>
+  </header>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section id="sobre-mi" class="about">
+    <div class="blob blob-blue about-blob" data-parallax="0.15"></div>
+    <div class="section-head" data-aos>
+      <span class="section-tag">Sobre mí</span>
+      <h2 class="section-title">Creando en el mundo digital</h2>
+    </div>
+
+    <div class="about-container">
+      <div class="about-text" data-aos>
+        <p>
+          Soy un profesional del área <strong>TIE</strong>, apasionado por los <strong>entornos virtuales</strong>
+          y los <strong>negocios digitales</strong>. Mi trabajo combina creatividad técnica y visión estratégica:
+          diseño experiencias 3D, desarrollo videojuegos, edito contenido audiovisual y construyo marcas
+          digitales completas — desde el diseño gráfico hasta el sitio web que las presenta al mundo.
+        </p>
+        <p>
+          Me caracteriza la versatilidad: puedo modelar un personaje en 3D, programar la mecánica de un
+          videojuego, editar un video para redes, gestionar la comunidad de una marca o levantar una
+          aplicación web full stack — todo con un enfoque profesional y orientado a resultados.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-item">
+            <h3 class="stat-number" data-count="7">0</h3>
+            <p>Áreas de especialización</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-count="100">0</h3>
+            <p>% Compromiso en cada proyecto</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-count="24">0</h3>
+            <p>Horas de pasión creativa</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual" data-aos>
+        <div class="orbit-wrap" data-parallax="0.1">
+          <div class="orbit-core"><i class="fa-solid fa-cubes"></i></div>
+          <div class="orbit orbit-1"><i class="fa-solid fa-cube"></i></div>
+          <div class="orbit orbit-2"><i class="fa-solid fa-gamepad"></i></div>
+          <div class="orbit orbit-3"><i class="fa-solid fa-film"></i></div>
+          <div class="orbit orbit-4"><i class="fa-solid fa-code"></i></div>
+          <div class="orbit orbit-5"><i class="fa-solid fa-palette"></i></div>
+          <div class="orbit orbit-6"><i class="fa-solid fa-hashtag"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section id="servicios" class="services">
+    <div class="blob blob-cyan services-blob" data-parallax="0.12"></div>
+    <div class="section-head" data-aos>
+      <span class="section-tag">Lo que hago</span>
+      <h2 class="section-title">Servicios &amp; Especialidades</h2>
+      <p class="section-subtitle">Soluciones digitales completas para dar vida a tus ideas y proyectos</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-cube"></i></div>
+        <h3>Animación 3D</h3>
+        <p>Modelado, texturizado y animación de personajes y entornos en 3D con calidad profesional.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-dice-d6"></i></div>
+        <h3>Videojuegos 3D</h3>
+        <p>Diseño y desarrollo de videojuegos tridimensionales, desde la mecánica hasta el mundo jugable.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-gamepad"></i></div>
+        <h3>Videojuegos 2D</h3>
+        <p>Creación de videojuegos 2D con jugabilidad pulida, arte y diseño de niveles atractivos.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-film"></i></div>
+        <h3>Edición de Video</h3>
+        <p>Edición profesional para redes, publicidad y contenido audiovisual con narrativa impactante.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3>Creación de Contenido</h3>
+        <p>Ideación y producción de contenido digital estratégico enfocado en conectar con audiencias.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-hashtag"></i></div>
+        <h3>Redes Sociales</h3>
+        <p>Administración y crecimiento de comunidades digitales con estrategias de contenido efectivas.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+        <h3>Diseño Gráfico</h3>
+        <p>Identidad visual, branding y piezas gráficas que comunican y destacan tu marca.</p>
+      </div>
+
+      <div class="service-card" data-aos>
+        <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Desarrollo Web Full Stack</h3>
+        <p>Sitios y aplicaciones web completas, del frontend al backend, responsivas y funcionales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTAFOLIO ===== -->
+  <section id="portafolio" class="portfolio">
+    <div class="section-head" data-aos>
+      <span class="section-tag">Mi trabajo</span>
+      <h2 class="section-title">Portafolio de Proyectos</h2>
+      <p class="section-subtitle">Una muestra de lo que puedo crear para tu próximo proyecto</p>
+    </div>
+
+    <div class="portfolio-filters" data-aos>
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="3d">3D &amp; Juegos</button>
+      <button class="filter-btn" data-filter="video">Video</button>
+      <button class="filter-btn" data-filter="diseno">Diseño</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <div class="portfolio-card" data-category="3d" data-aos>
+        <div class="portfolio-media grad-1">
+          <i class="fa-solid fa-cube"></i>
+          <img src="assets/img/portfolio/animacion-3d.jpg" alt="Proyecto de Animación 3D" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Animación 3D</span>
+          <h3>Proyecto de Animación 3D</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="3d" data-aos>
+        <div class="portfolio-media grad-2">
+          <i class="fa-solid fa-gamepad"></i>
+          <img src="assets/img/portfolio/videojuego-2d.jpg" alt="Proyecto de Videojuego 2D" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Videojuego 2D</span>
+          <h3>Proyecto de Videojuego</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="video" data-aos>
+        <div class="portfolio-media grad-3">
+          <i class="fa-solid fa-film"></i>
+          <img src="assets/img/portfolio/edicion-video.jpg" alt="Proyecto Audiovisual" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Edición de Video</span>
+          <h3>Proyecto Audiovisual</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="diseno" data-aos>
+        <div class="portfolio-media grad-4">
+          <i class="fa-solid fa-palette"></i>
+          <img src="assets/img/portfolio/diseno-grafico.jpg" alt="Identidad de Marca" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Diseño Gráfico</span>
+          <h3>Identidad de Marca</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="web" data-aos>
+        <div class="portfolio-media grad-5">
+          <i class="fa-solid fa-code"></i>
+          <img src="assets/img/portfolio/desarrollo-web.jpg" alt="Sitio Web Full Stack" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Desarrollo Web</span>
+          <h3>Sitio Web Full Stack</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="diseno" data-aos>
+        <div class="portfolio-media grad-6">
+          <i class="fa-solid fa-hashtag"></i>
+          <img src="assets/img/portfolio/creacion-contenido.jpg" alt="Campaña para Redes" loading="lazy"
+            onerror="this.style.display='none'">
+        </div>
+        <div class="portfolio-caption">
+          <span>Contenido Digital</span>
+          <h3>Campaña para Redes</h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="contact">
+    <div class="blob blob-cyan contact-blob" data-parallax="0.15"></div>
+    <div class="section-head" data-aos>
+      <span class="section-tag">Contacto</span>
+      <h2 class="section-title">Hablemos de tu proyecto</h2>
+      <p class="section-subtitle">¿Tienes una idea en mente? Cuéntame los detalles y hagámosla realidad</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info" data-aos>
+        <a href="mailto:masterhoperxd@gmail.com" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <p>masterhoperxd@gmail.com</p>
+          </div>
+        </a>
+
+        <a href="https://wa.me/5583702364" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>Escríbeme directamente</p>
+          </div>
+        </a>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Disponibilidad</h4>
+            <p>Proyectos remotos, abierto a nuevas oportunidades</p>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-aos>
+        <div class="form-row">
+          <div class="input-group">
+            <input type="text" id="name" name="name" required placeholder=" ">
+            <label for="name">Nombre</label>
+          </div>
+          <div class="input-group">
+            <input type="email" id="email" name="email" required placeholder=" ">
+            <label for="email">Email</label>
+          </div>
+        </div>
+        <div class="input-group">
+          <input type="text" id="subject" name="subject" required placeholder=" ">
+          <label for="subject">Asunto</label>
+        </div>
+        <div class="input-group">
+          <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+          <label for="message">Mensaje</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">
+          Enviar mensaje <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <a href="#inicio" class="nav-logo">TN<span>.</span></a>
+      <p>&copy; <span id="year"></span> Tu Nombre. Todos los derechos reservados.</p>
+      <div class="footer-socials">
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

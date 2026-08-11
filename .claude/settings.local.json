@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-Process httpd -ErrorAction SilentlyContinue\")",
+      "PowerShell($conn = Get-NetTCPConnection -LocalPort 8099 -ErrorAction SilentlyContinue; if \\($conn\\) { $conn | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; \"stopped\" } else { \"not found\" })"
+    ]
+  }
+}
